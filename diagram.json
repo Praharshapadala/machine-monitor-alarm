@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-nano", "id": "nano", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "cur", "top": 152.3, "left": -77, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "tmp", "top": 152.3, "left": 57.4, "attrs": {} },
+    { "type": "wokwi-led", "id": "l1", "top": -130, "left": 0, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "l2", "top": -130, "left": 60, "attrs": { "color": "orange" } },
+    { "type": "wokwi-led", "id": "l3", "top": -130, "left": 120, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -60, "left": 0, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": -45, "left": 60, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": -30, "left": 120, "attrs": { "value": "220" } },
+    { "type": "wokwi-buzzer", "id": "bz", "top": -130, "left": 210, "attrs": {} }
+  ],
+  "connections": [
+    [ "cur:VCC", "nano:5V", "red", [] ],
+    [ "cur:GND", "nano:GND.1", "black", [] ],
+    [ "cur:SIG", "nano:A0", "green", [] ],
+    [ "tmp:VCC", "nano:5V", "red", [] ],
+    [ "tmp:GND", "nano:GND.1", "black", [] ],
+    [ "tmp:SIG", "nano:A1", "green", [] ],
+    [ "nano:2", "r1:1", "orange", [] ],
+    [ "r1:2", "l1:A", "orange", [] ],
+    [ "nano:3", "r2:1", "orange", [] ],
+    [ "r2:2", "l2:A", "orange", [] ],
+    [ "nano:4", "r3:1", "orange", [] ],
+    [ "r3:2", "l3:A", "orange", [] ],
+    [ "l1:C", "nano:GND.2", "black", [] ],
+    [ "l2:C", "nano:GND.2", "black", [] ],
+    [ "l3:C", "nano:GND.2", "black", [] ],
+    [ "nano:8", "bz:2", "purple", [] ],
+    [ "bz:1", "nano:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
