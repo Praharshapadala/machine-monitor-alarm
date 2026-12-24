@@ -67,4 +67,5 @@ Workshops, small industries, water pumps and lab equipment.
 - Logging of wasted energy
 
 ## Status
-Simulation complete. Hardware build pending.
+Simulation complete. Hardware build is developing.
+
